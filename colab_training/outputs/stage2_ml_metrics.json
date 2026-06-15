@@ -1,0 +1,57 @@
+{
+  "isolation_forest": {
+    "contamination": 0.05,
+    "n_estimators": 200,
+    "total_anomalies": 158,
+    "anomaly_pct": 5.027044225262488
+  },
+  "kmeans": {
+    "k": 4,
+    "silhouette": 0.2848699168457788,
+    "segments": [
+      {
+        "cluster": 0,
+        "monthly_income_computed": 48643.0681632653,
+        "monthly_expense_computed": 19406.782040816328,
+        "savings_rate": 0.5244102040816326,
+        "budget_utilisation": 0.3735489795918367,
+        "is_anomaly": 0.0,
+        "sample_count": 49
+      },
+      {
+        "cluster": 1,
+        "monthly_income_computed": 35573.87024126984,
+        "monthly_expense_computed": 10637.506247619047,
+        "savings_rate": 0.6891133333333332,
+        "budget_utilisation": 0.30898184126984124,
+        "is_anomaly": 0.0,
+        "sample_count": 1575
+      },
+      {
+        "cluster": 2,
+        "monthly_income_computed": 893.3757274119448,
+        "monthly_expense_computed": 2584.4301531393567,
+        "savings_rate": -0.00758468606431853,
+        "budget_utilisation": 0.09640551301684533,
+        "is_anomaly": 0.0,
+        "sample_count": 653
+      },
+      {
+        "cluster": 3,
+        "monthly_income_computed": 71602.93166666666,
+        "monthly_expense_computed": 27956.42138418079,
+        "savings_rate": 0.5922878531073447,
+        "budget_utilisation": 0.40771214689265534,
+        "is_anomaly": 0.0,
+        "sample_count": 708
+      }
+    ],
+    "segment_names": {
+      "2": "Riskli Harcayıcılar",
+      "0": "Orta Profil",
+      "3": "Dengeli Tasarrufçular",
+      "1": "Güçlü Tasarrufçular",
+      "-1": "ANOMALİ"
+    }
+  }
+}

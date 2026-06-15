@@ -1,0 +1,72 @@
+{
+  "model": "XGBoost Classifier",
+  "label_source": "stage4_coached_users.csv",
+  "test_accuracy": 0.9689836610357242,
+  "test_macro_f1": 0.9359357210422395,
+  "cv_accuracy_mean": 0.9731350114416475,
+  "cv_accuracy_std": 0.003407686587017866,
+  "cv_f1_mean": 0.9438431295021997,
+  "cv_f1_std": 0.00768350610001047,
+  "n_features": 39,
+  "feature_cols": [
+    "monthly_income_computed",
+    "monthly_expense_computed",
+    "savings_rate",
+    "budget_utilisation",
+    "net_cashflow",
+    "expense_lag1",
+    "expense_lag2",
+    "expense_lag3",
+    "income_lag1",
+    "savings_lag1",
+    "savings_lag2",
+    "month_sin",
+    "month_cos",
+    "cluster",
+    "anomaly_score",
+    "expense_rolling3m_mean",
+    "expense_rolling3m_std",
+    "txn_count",
+    "share_ALISVERIS",
+    "share_BANKA_KESINTISI",
+    "share_DIGER",
+    "share_EGITIM",
+    "share_EGLENCE",
+    "share_FATURA",
+    "share_MARKET",
+    "share_SAGLIK",
+    "share_SEYAHAT",
+    "share_ULASIM",
+    "share_VIRMAN",
+    "share_YEME_ICME",
+    "share_NAKIT_ISLEMLERI",
+    "spend_ALISVERIS",
+    "spend_BANKA_KESINTISI",
+    "spend_DIGER",
+    "spend_EGITIM",
+    "spend_EGLENCE",
+    "spend_FATURA",
+    "spend_MARKET",
+    "spend_SAGLIK"
+  ],
+  "per_class": {
+    "GREAT_SAVER": {
+      "precision": 0.9941540577716643,
+      "recall": 0.9685092127303182,
+      "f1": 0.981164092991685,
+      "support": 2985
+    },
+    "HIGH_DEBT_RISK": {
+      "precision": 0.8868360277136259,
+      "recall": 0.9552238805970149,
+      "f1": 0.9197604790419162,
+      "support": 402
+    },
+    "NEEDS_BUDGETING": {
+      "precision": 0.8296296296296296,
+      "recall": 1.0,
+      "f1": 0.9068825910931174,
+      "support": 224
+    }
+  }
+}

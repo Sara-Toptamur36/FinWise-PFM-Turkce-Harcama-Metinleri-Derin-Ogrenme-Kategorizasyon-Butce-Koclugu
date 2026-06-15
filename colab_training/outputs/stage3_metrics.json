@@ -1,0 +1,131 @@
+{
+  "test_metrics": {
+    "model": "LightGBM v3",
+    "MAE": 4611.74,
+    "RMSE": 7047.11,
+    "MAPE": 75.12,
+    "SMAPE": 42.55,
+    "WAPE": 29.16
+  },
+  "cv_results": [
+    {
+      "fold": 1,
+      "smape": 48.32943445869062,
+      "wape": 38.784292475509694,
+      "train_size": 375,
+      "test_size": 375
+    },
+    {
+      "fold": 2,
+      "smape": 48.91714551236046,
+      "wape": 38.88498229143053,
+      "train_size": 750,
+      "test_size": 375
+    },
+    {
+      "fold": 3,
+      "smape": 46.11361229365516,
+      "wape": 34.881127832343445,
+      "train_size": 1125,
+      "test_size": 375
+    },
+    {
+      "fold": 4,
+      "smape": 46.50007978191355,
+      "wape": 36.731000890662344,
+      "train_size": 1500,
+      "test_size": 375
+    },
+    {
+      "fold": 5,
+      "smape": 43.933630257570364,
+      "wape": 33.91628420504096,
+      "train_size": 1875,
+      "test_size": 375
+    }
+  ],
+  "cv_smape_mean": 46.75878046083803,
+  "cv_smape_std": 1.9742172722910458,
+  "cv_wape_mean": 36.639537538997395,
+  "cv_wape_std": 2.244909510201962,
+  "n_features": 35,
+  "feature_cols": [
+    "monthly_income_computed",
+    "monthly_expense_computed",
+    "savings_rate",
+    "budget_utilisation",
+    "net_cashflow",
+    "expense_lag1",
+    "expense_lag2",
+    "expense_lag3",
+    "income_lag1",
+    "income_lag2",
+    "income_lag3",
+    "savings_lag1",
+    "savings_lag2",
+    "savings_lag3",
+    "month_sin",
+    "month_cos",
+    "expense_rolling3m_mean",
+    "expense_rolling3m_std",
+    "income_rolling3m_mean",
+    "expense_anomaly_flag",
+    "expense_peer_pct",
+    "income_peer_pct",
+    "savings_peer_pct",
+    "is_anomaly",
+    "anomaly_score",
+    "spend_ALISVERIS",
+    "spend_BANKA_KESINTISI",
+    "spend_DIGER",
+    "spend_EGITIM",
+    "spend_EGLENCE",
+    "spend_FATURA",
+    "spend_MARKET",
+    "spend_SAGLIK",
+    "cluster_enc",
+    "txn_count"
+  ],
+  "shap_top10": [
+    {
+      "feature": "expense_rolling3m_mean",
+      "mean_shap": 0.3410744972052282
+    },
+    {
+      "feature": "month_sin",
+      "mean_shap": 0.24491032553547756
+    },
+    {
+      "feature": "expense_lag2",
+      "mean_shap": 0.11700742895139904
+    },
+    {
+      "feature": "expense_lag3",
+      "mean_shap": 0.08749756269848771
+    },
+    {
+      "feature": "monthly_expense_computed",
+      "mean_shap": 0.08374731273737271
+    },
+    {
+      "feature": "expense_rolling3m_std",
+      "mean_shap": 0.08270531871927465
+    },
+    {
+      "feature": "month_cos",
+      "mean_shap": 0.05767792864438495
+    },
+    {
+      "feature": "income_lag2",
+      "mean_shap": 0.04629224844146652
+    },
+    {
+      "feature": "expense_lag1",
+      "mean_shap": 0.046171518829141514
+    },
+    {
+      "feature": "income_lag3",
+      "mean_shap": 0.03938051118357308
+    }
+  ]
+}
